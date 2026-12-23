@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>บทพูดกับลูกค้า | Nisia Studio</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f4f6f5;--card:#fff;--ink:#14231d;--mute:#56665f;--line:#d9e0dc;--brand:#0b6b4b;--on:#fff;--soft:#e2f0ea;--blank:#8a4b00;--blankbg:#fff0d6}
+@media(prefers-color-scheme:dark){:root{--bg:#101714;--card:#18211d;--ink:#e8efeb;--mute:#9fb0a8;--line:#2c3933;--brand:#5fd0a3;--on:#07261a;--soft:#1d3b2f;--blank:#ffcf87;--blankbg:#3b2b10}}
+*{box-sizing:border-box;scrollbar-width:thin;scrollbar-color:var(--brand) transparent}
+::-webkit-scrollbar{width:8px;height:6px}::-webkit-scrollbar-thumb{background:var(--brand);border-radius:9px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Anuphan,"Noto Sans Thai",Thonburi,sans-serif}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.wrap{max-width:1040px;margin:auto;padding:28px 16px 64px}
+h1{font-size:30px;line-height:1.3;margin:0}header p{margin:4px 0 20px;color:var(--mute)}
+.set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:12px;align-items:end;margin-bottom:20px}
+.set label{font-size:14px;font-weight:500;color:var(--mute)}
+.set input{display:block;width:100%;height:44px;margin-top:4px;padding:0 12px;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px}
+.seg{display:flex;height:44px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px}
+.seg button{border:0;background:none;border-radius:7px;padding:0 14px;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.seg [aria-pressed=true]{background:var(--brand);color:var(--on);font-weight:600}
+.main{display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px;align-items:start}
+nav{position:sticky;top:16px}
+.list{position:relative;display:flex;flex-direction:column}
+.list a{position:relative;z-index:1;padding:10px 14px;min-height:46px;color:var(--ink);text-decoration:none;border-radius:10px;transition:color .25s}
+.list a[aria-current]{color:var(--on);font-weight:600}
+#pill{position:absolute;left:0;top:0;background:var(--brand);border-radius:10px;transition:transform .3s cubic-bezier(.2,.8,.2,1),width .3s,height .3s}
+#view{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}
+h2{font-size:23px;line-height:1.35;margin:0 0 4px}.goal{margin:0 0 18px;color:var(--mute)}
+h3{font-size:17px;margin:26px 0 10px}
+.row{display:flex;margin:10px 0}.b{max-width:min(620px,92%);padding:12px 14px;border-radius:14px;overflow-wrap:anywhere}
+.us{justify-content:flex-end}.us .b{background:var(--soft);border-bottom-right-radius:4px}
+.them .b{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px}
+.who{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:13px;font-weight:600;color:var(--mute)}
+.copy{border:0;background:none;color:var(--brand);font-weight:600;cursor:pointer;min-height:36px;padding:0 6px;margin:-6px -6px -6px 0}
+.txt{white-space:pre-line}.txt i{font-style:normal;color:var(--blank);background:var(--blankbg);border-radius:5px;padding:0 4px}
+.tips{margin:0;padding-left:22px}.tips li{margin:6px 0}
+@media(max-width:760px){.wrap{padding-top:20px}h1{font-size:26px}.set{grid-template-columns:1fr 1fr}.main{display:block}
+nav{top:0;z-index:5;margin:0 -16px 20px;padding:8px 16px;background:var(--bg);border-bottom:1px solid var(--line);overflow-x:auto}
+.list{flex-direction:row;width:max-content;gap:4px}.list a{white-space:nowrap;padding:8px 14px;min-height:44px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{nav,.set,.copy{display:none}.main{display:block}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>บทพูดกับลูกค้า</h1><p>สำหรับคุยกับร้านเช่ารถที่สนใจระบบจัดการรถเช่า</p></header>
+<div class="set">
+<label>ชื่อผู้พูด<input id="me" autocomplete="off"></label>
+<label>ชื่อลูกค้า<input id="cus" autocomplete="off"></label>
+<label>จำนวนรถ<input id="car" autocomplete="off"></label>
+<div class="seg" role="group" aria-label="คำลงท้าย"><button data-g="m">ผม / ครับ</button><button data-g="f">ดิฉัน / ค่ะ</button></div>
+</div>
+<div class="main"><nav aria-label="สถานการณ์"><div class="list" id="list"><span id="pill"></span></div></nav><main id="view" tabindex="-1" style="outline:0"></main></div>
+<div id="live" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
+</div>
+<script>
+// {k}=ครับ/ค่ะ {q}=ครับ/คะ {p}=ผม/ดิฉัน  [..]=ช่องที่ต้องเติม   u=เรา c=ลูกค้า h=หัวข้อย่อย
+const S=[
+["call","โทรครั้งแรก","ให้ลูกค้าเล่าวิธีเช็กรถว่างก่อน แล้วค่อยนัดดูหน้าจอ",[
+["u","สวัสดี{k}คุณ[ชื่อลูกค้า] {p}[ชื่อผู้พูด] จาก Nisia Studio {k} ที่คุณกรอกฟอร์มเรื่องระบบรถเช่าไว้ สะดวกคุยสัก 3 นาทีไหม{q}"],
+["c","ได้ครับ"],
+["u","ขอบคุณ{k} ในฟอร์มแจ้งว่ามีรถ [จำนวนรถ] คัน ตอนนี้กว่าจะรู้ว่าคันไหนว่าง ต้องถามใครบ้าง{q}"],
+["c","ให้น้องไล่ดูในไลน์กลุ่มครับ"],
+["u","ครั้งล่าสุดที่บอกลูกค้าว่าว่าง แต่จริง ๆ ไม่ว่าง ตอนนั้นจบยังไง{q}"],
+["c","ต้องไปหารถที่อื่นมาให้ครับ"],
+["u","ถ้าเปิดหน้าเดียวแล้วเห็นว่าคันไหนว่าง คันไหนต้องคืนวันนี้ จะช่วยเรื่องนี้ได้ไหม{q}"],
+["c","ช่วยได้ครับ"],
+["u","งั้นขอ 15 นาที {p}เปิดหน้าจอให้ดูเลย{k} พรุ่งนี้ 10 โมง หรือบ่าย 2 สะดวกกว่ากัน{q}"],
+["h","ถ้าลูกค้าไม่สะดวกคุย"],["u","ได้{k} ให้โทรกลับช่วงบ่ายนี้ หรือพรุ่งนี้เช้าดี{q}"],
+["h","ถ้าไม่แน่ใจว่าเป็นร้านเช่ารถ"],["u","ขอถามก่อนนะ{q} ตอนนี้เปิดให้เช่ารถอยู่แล้ว หรือกำลังจะเริ่ม{q}"]]],
+["chat","ทักแชตครั้งแรก","ถามข้อเดียวที่ตอบเป็นตัวเลขได้",[
+["u","คุณ[ชื่อลูกค้า]{q} {p}[ชื่อผู้พูด] จาก Nisia Studio เรื่องระบบรถเช่าที่กรอกฟอร์มไว้{k}\nตอนนี้ร้านเช็กรถว่างจากอะไร{q}\n1) Excel\n2) ไลน์กลุ่ม\n3) มีระบบแล้ว\nตอบเป็นตัวเลขได้เลย{k}"],
+["c","1 ครับ"],
+["u","ขอบคุณ{k} ขอโทรคุยสั้น ๆ เพื่อประเมินให้ฟรี วันนี้ช่วงบ่าย หรือพรุ่งนี้เช้าสะดวกกว่ากัน{q}"],
+["c","พรุ่งนี้เช้าครับ"],
+["u","ได้{k} พรุ่งนี้ [เวลา] {p}โทรเบอร์ที่ให้ไว้ในฟอร์มนะ{q}"]]],
+["need","ถามความต้องการ","หาเรื่องเดียวที่ลูกค้าอยากแก้ก่อน",[
+["u","เวลาลูกค้าโทรมาถามว่ามีรถว่างไหม ต้องเปิดดูกี่ที่{q}"],["c","เปิด Excel แล้วถามในกลุ่มอีกทีครับ"],
+["u","เคยรับจองซ้อนไหม{q}"],["c","เคยครับ ช่วงเทศกาล"],
+["u","ตอนนั้นแก้ยังไง{q}"],["c","ต้องหารถคันอื่นให้ลูกค้าครับ"],
+["u","ถ้าแก้ได้เรื่องเดียวก่อน อยากให้เรื่องไหนหายไปที่สุด{q}"],["c","เรื่องจองซ้อนครับ"],
+["u","เรื่องระบบ คุณ[ชื่อลูกค้า]ตัดสินใจเอง หรือมีใครที่ควรคุยด้วยกัน{q}"]]],
+["price","ลูกค้าถามราคา","ตอบตัวเลขและเหตุผลก่อน แล้วค่อยถามต่อ",[
+["c","ราคาเท่าไหร่ครับ"],
+["u","สำหรับรถ [จำนวนรถ] คัน ค่าระบบ [ราคา] บาท และรายเดือน [ราคา] บาท รวม [สิ่งที่รวม] {k} ตอนนี้ร้านมีกี่สาขา{q}"],
+["h","ถ้ายังไม่มีราคาที่ยืนยันแล้ว"],
+["u","ขึ้นกับจำนวนรถและสิ่งที่ต้องใช้{k} {p}จะส่งใบเสนอราคาให้ภายใน [วัน] ขอถามข้อเดียวก่อน อยากได้แค่เช็กคิวรถ หรือรวมสัญญาและการเงินด้วย{q}"],
+["h","ถ้าลูกค้าบอกว่าแพง"],["c","แพงไปครับ"],
+["u","เข้าใจ{k} เทียบกับเจ้าอื่น หรือเทียบกับที่ทำเองใน Excel อยู่{q}"]]],
+["think","ขอคิดดูก่อน","ถามให้รู้ว่าติดเรื่องไหน โดยไม่เร่ง",[
+["c","ขอคิดดูก่อนครับ"],
+["u","ได้{k} ที่ยังไม่แน่ใจเป็นเรื่องราคา เรื่องทีมใช้ไม่เป็น หรือยังไม่เห็นว่าจะช่วยได้จริง{q}"],
+["c","กลัวน้องใช้ไม่เป็นครับ"],
+["u","งั้นวันดูหน้าจอชวนน้องคนที่เช็กรถมาด้วยเลย{k} ให้น้องลองกดเอง ถ้าน้องว่ายาก ค่อยไม่เอา{k}"],
+["c","ก็ดีครับ"],
+["u","{p}ส่งสรุปที่คุยกันวันนี้ให้ในแชต แล้วทักหาอีกครั้งวัน[วัน]นะ{q}"]]],
+["excel","มีระบบอยู่แล้ว","ไม่ติของเดิม ถามหาจุดที่ยังต้องทำมือ",[
+["h","ใช้ Excel อยู่"],["c","ใช้ Excel อยู่ ก็โอเคนะครับ"],
+["u","ถ้าลงตัวอยู่แล้วก็ใช้ต่อได้เลย{k} ขอถามข้อเดียว ถ้าคนที่ดูแลไฟล์หยุดงาน คนอื่นเช็กรถว่างแทนได้ไหม{q}"],
+["c","ก็ลำบากอยู่ครับ"],
+["u","ตรงนี้ที่ระบบช่วยได้{k} ทุกคนเห็นรถว่างและรถที่ต้องคืนวันนี้ในหน้าเดียว อยากลองดูหน้าจอไหม{q}"],
+["h","ใช้ของเจ้าอื่นอยู่"],["c","มีระบบของเจ้าอื่นแล้วครับ"],
+["u","ดี{k} มีอะไรที่ยังต้องทำมืออยู่ไหม{q}"],["c","รายงานตอนเช้ายังต้องพิมพ์เองครับ"],
+["u","{p}ประเมินเฉพาะเรื่องนั้นให้ฟรีได้{k} ถ้าระบบเดิมทำได้อยู่แล้ว จะบอกตรง ๆ {k}"]]],
+["meet","นัดดูหน้าจอ","ทวนปัญหาของลูกค้า แล้วให้เลือกหนึ่งในสองเวลา",[
+["u","สรุปคือตอนนี้มีรถ [จำนวนรถ] คัน เช็กจาก [Excel/ไลน์] และอยากแก้เรื่อง [ปัญหา] ก่อน ถูกไหม{q}"],["c","ใช่ครับ"],
+["u","{p}ขอนัดวิดีโอคอล 15 นาที เปิดหน้าจอให้ดู สะดวก [วันและเวลา 1] หรือ [วันและเวลา 2] {q}"],["c","วันแรกครับ"],
+["u","ได้{k} {p}ส่งลิงก์ให้ในแชต ถ้ามีไฟล์ที่ใช้อยู่ เตรียมมาดูด้วยกันได้ โดยลบชื่อและเบอร์ลูกค้าออกก่อนนะ{q}"]]],
+["follow","ตามเมื่อเงียบ","ตามไม่เกิน 3 ครั้ง แล้วหยุด",[
+["h","วันถัดไป"],["u","สวัสดี{k}คุณ[ชื่อลูกค้า] {p}[ชื่อผู้พูด] จาก Nisia Studio เมื่อวานโทรหาเรื่องระบบรถเช่าแต่ไม่ได้คุยกัน วันนี้สะดวกช่วงไหน{q}"],
+["h","อีก 2–3 วัน"],["u","คุณ[ชื่อลูกค้า]{q} ตอนนี้ยังเช็กรถว่างจาก Excel หรือไลน์กลุ่มอยู่ไหม{q}"],
+["h","หลังส่งใบเสนอราคา"],["u","คุณ[ชื่อลูกค้า]{q} เรื่อง [ปัญหา] ที่คุยกันไว้ {p}สรุปวิธีแก้ให้ในไฟล์นี้ หน้า [เลขหน้า] {k}\nถ้าเริ่มได้แค่อย่างเดียวก่อน อยากให้แก้เรื่องไหน{q}"],
+["h","ครั้งสุดท้าย"],["u","{p}ขอไม่รบกวนต่อนะ{q} ถ้าอยากคุยเรื่องระบบรถเช่าเมื่อไหร่ ทักมาได้เลย{k}"]]],
+["rules","หลักการพูด","ใช้ตรวจข้อความก่อนกดส่ง",[
+["t","เปิดด้วยเรื่องของลูกค้า ไม่ใช่เรื่องไฟล์หรือเรื่องของเรา"],["t","หนึ่งข้อความ พูดเรื่องเดียว"],["t","ถ้าลูกค้าถามเรื่องเงิน ตอบตัวเลขก่อนแล้วค่อยอธิบาย"],["t","จบด้วยคำถามเดียวที่ตอบได้ในหนึ่งบรรทัด"],["t","รับปากเฉพาะสิ่งที่ทำได้จริง"]]]
+];
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let g="m";const F={"ชื่อผู้พูด":"me","ชื่อลูกค้า":"cus","จำนวนรถ":"car"};
+const say=s=>s.replace(/\{k\}/g,g=="m"?"ครับ":"ค่ะ").replace(/\{q\}/g,g=="m"?"ครับ":"คะ").replace(/\{p\}/g,g=="m"?"ผม":"ดิฉัน");
+const parts=s=>say(s).split(/(\[[^\]]+\])/).filter(Boolean).map(p=>{if(p[0]!="[")return[p,0];const v=F[p.slice(1,-1)]&&$(F[p.slice(1,-1)]).value.trim();return v?[v,0]:[p,1]});
+const plain=s=>parts(s).map(p=>p[0]).join("");
+const cur=()=>S.find(s=>s[0]==location.hash.slice(1))||S[0];
+async function copy(t,b){try{await navigator.clipboard.writeText(t)}catch{const a=el("textarea");a.value=t;document.body.append(a);a.select();const ok=document.execCommand("copy");a.remove();if(!ok){b.textContent="คัดลอกไม่ได้";return}}
+b.textContent="คัดลอกแล้ว";$("live").textContent="คัดลอกแล้ว";setTimeout(()=>{b.textContent="คัดลอก";$("live").textContent=""},1500)}
+function draw(){const s=cur(),v=$("view");v.replaceChildren(el("h2","",s[1]),el("p","goal",s[2]));let ul;
+for(const[k,x]of s[3]){if(k=="h"){v.append(el("h3","",x));continue}if(k=="t"){if(!ul)v.append(ul=el("ol","tips"));ul.append(el("li","",x));continue}
+const r=el("div","row "+(k=="u"?"us":"them")),b=el("div","b"),w=el("div","who");w.append(el("span","",k=="u"?"เรา":"ลูกค้า (ตัวอย่าง)"));
+if(k=="u"){const c=el("button","copy","คัดลอก");c.onclick=()=>copy(plain(x),c);w.append(c)}
+const t=el("div","txt");if(k=="u")for(const[p,m]of parts(x))t.append(m?el("i","",p):p);else t.textContent=x;b.append(w,t);r.append(b);v.append(r)}}
+function pill(){const a=document.querySelector("#list [aria-current]"),p=$("pill");p.style.width=a.offsetWidth+"px";p.style.height=a.offsetHeight+"px";p.style.transform=`translate(${a.offsetLeft}px,${a.offsetTop}px)`}
+function go(first){const id=cur()[0];document.querySelectorAll("#list a").forEach(a=>{if(a.dataset.id==id){a.setAttribute("aria-current","page");const n=a.closest("nav");n.scrollTo({left:a.offsetLeft-60,behavior:first?"auto":"smooth"})}else a.removeAttribute("aria-current")});
+draw();pill();if(!first){const v=$("view");v.style.animation="none";v.offsetWidth;v.style.animation="";const m=document.querySelector(".main").getBoundingClientRect().top+scrollY;if(scrollY>m)scrollTo(0,m)}}
+for(const s of S){const a=el("a","",s[1]);a.href="#"+s[0];a.dataset.id=s[0];$("list").append(a)}
+function gender(x){g=x;document.querySelectorAll("[data-g]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.g==g));draw()}
+document.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>gender(b.dataset.g));
+Object.values(F).forEach(i=>$(i).oninput=draw);
+addEventListener("hashchange",()=>go());addEventListener("resize",pill);document.fonts?.ready.then(pill);
+gender("m");go(true);
+</script>
+</body>
+</html>
